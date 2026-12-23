@@ -1,0 +1,13 @@
+<svg viewBox="0 0 680 280" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>拾光 Logo</title>
+<desc>暖琥珀色圆角图标：白色相框内是山与日出，右上角一颗四角星光；右侧为「拾光」字样与 slogan。</desc>
+
+<rect x="50" y="40" width="200" height="200" rx="46" fill="#F2A33C"/>
+<rect x="82" y="92" width="136" height="96" rx="12" fill="#FFFFFF"/>
+<polygon points="108,176 150,128 192,176" fill="#F2A33C"/>
+<circle cx="174" cy="122" r="11" fill="#F2A33C"/>
+<path d="M 202 56 Q 202 82 228 82 Q 202 82 202 108 Q 202 82 176 82 Q 202 82 202 56 Z" fill="#FFFFFF"/>
+
+<text x="288" y="165" font-size="88" font-weight="500" fill="#2C2C2A">拾光</text>
+<text x="291" y="210" font-size="24" fill="#888780">把最好的照片留下来</text>
+</svg>
